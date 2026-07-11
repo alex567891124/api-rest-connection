@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import EditItemScreen from './screens/EditItemScreen';
 
 import HomeScreen from './screens/HomeScreen';
 import ItemsScreen from './screens/ItemsScreen';
@@ -37,7 +38,11 @@ export default function App() {
           component={DetailScreen}
           options={{ title: 'Detalles de la Tarea' }}
         />
-
+         <Stack.Screen
+         name="Editar Item"
+         component={EditItemScreen}
+        />
+        
         <Stack.Screen name="Nueva Tarea">
           {(props) => (
             <AddItemScreen
